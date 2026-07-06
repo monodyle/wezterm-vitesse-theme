@@ -1,5 +1,25 @@
 <h1 align="center">Vitesse Theme for WezTerm</h1>
 
+<p align="center">
+<img width="1275" alt="Screenshot Light" src="./.github/assets/light.png">
+<sub><samp>Vitesse Light</samp></sub>
+</p>
+
+<p align="center">
+<img width="1275" alt="Screenshot Dark" src="./.github/assets/dark.png">
+<sub><samp>Vitesse Dark</samp></sub>
+</p>
+
+<p align="center">
+<img width="1275" alt="Screenshot Light Soft" src="./.github/assets/light_soft.png">
+<sub><samp>Vitesse Light Soft</samp></sub>
+</p>
+
+<p align="center">
+<img width="1275" alt="Screenshot Dark Soft" src="./.github/assets/dark_soft.png">
+<sub><samp>Vitesse Dark Soft</samp></sub>
+</p>
+
 ## Usage
 
 To install the theme using the built-in WezTerm plugin support, add these lines
