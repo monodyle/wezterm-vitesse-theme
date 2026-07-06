@@ -9,7 +9,7 @@ local M = {}
 
 local dark_palette = {
     base = '#121212',
-    overlay = '#191919',
+    overlay = '#181818',
     muted = '#777777',
     subtle = '#666666',
     text = 'rgba(219, 215, 202, 0.93)',
@@ -76,7 +76,7 @@ local function dark_colors()
         },
 
         scrollbar_thumb = 'rgba(222, 220, 213, 0.063)',
-        split = dark_palette.overlay,
+        split = '#191919',
 
         compose_cursor = '#d4976c',
 
@@ -207,7 +207,7 @@ M.light = {
 
 local dark_soft_palette = {
     base = '#222222',
-    overlay = '#252525',
+    overlay = '#292929',
     muted = '#777777',
     subtle = '#666666',
     text = 'rgba(219, 215, 202, 0.93)',
@@ -274,7 +274,7 @@ local function dark_soft_colors()
         },
 
         scrollbar_thumb = 'rgba(222, 220, 213, 0.063)',
-        split = dark_soft_palette.overlay,
+        split = '#252525',
 
         compose_cursor = '#d4976c',
 
