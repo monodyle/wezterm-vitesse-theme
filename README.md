@@ -59,5 +59,4 @@ This project is based on [vscode-theme-vitesse](https://github.com/antfu/vscode-
 
 ## License
 
-MIT - Copyright (c) 2021 Anthony Fu<br>
 MIT - Copyright (c) 2026 Monody Le
